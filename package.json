@@ -1,0 +1,10 @@
+{
+  "name": "jf-aluminum-doors",
+  "private": true,
+  "type": "module",
+  "description": "jfaluminumdoors.com - static landing page + quote intake functions (api/)",
+  "dependencies": {
+    "@vercel/blob": "2.8.2",
+    "nodemailer": "10.2.1"
+  }
+}

@@ -1,9 +1,25 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://jfaluminumdoors.com/</loc>
-    <lastmod>2026-06-04</lastmod>
+    <loc>https://www.jfaluminumdoors.com/</loc>
+    <lastmod>2026-11-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image><image:loc>https://www.jfaluminumdoors.com/assets/storefront-black.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.jfaluminumdoors.com/assets/entry-door-sidelight.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.jfaluminumdoors.com/assets/black-patio-slider.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.jfaluminumdoors.com/assets/white-patio-slider.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.jfaluminumdoors.com/assets/picture-window.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.jfaluminumdoors.com/assets/storefront-white.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.jfaluminumdoors.com/assets/work/arched-pair-black.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.jfaluminumdoors.com/assets/work/door-sidelite-clear.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.jfaluminumdoors.com/assets/work/entrance-pair-sidelites-black.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.jfaluminumdoors.com/assets/work/entrance-pair-transom-clear.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.jfaluminumdoors.com/assets/work/office-door-frosted-black.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.jfaluminumdoors.com/assets/work/pair-windows-black.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.jfaluminumdoors.com/assets/work/sliding-door-4-panel-clear.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.jfaluminumdoors.com/assets/work/storefront-door-clear.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.jfaluminumdoors.com/assets/work/storefront-door-white.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.jfaluminumdoors.com/assets/work/storefront-install-clear.jpg</image:loc></image:image>
   </url>
 </urlset>
