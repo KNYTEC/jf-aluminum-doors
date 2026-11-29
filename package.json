@@ -3,6 +3,9 @@
   "private": true,
   "type": "module",
   "description": "jfaluminumdoors.com - static landing page + quote intake functions (api/)",
+  "scripts": {
+    "test": "node --test api/quote.test.js"
+  },
   "dependencies": {
     "@vercel/blob": "2.8.2",
     "nodemailer": "10.2.1"

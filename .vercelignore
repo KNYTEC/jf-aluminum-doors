@@ -4,5 +4,3 @@ README.md
 .env*
 node_modules
 api/*.test.js
-# 10/30/26: quote-form backend held back until SMTP_PASS is set in Vercel - remove these two lines to ship the form
-api

@@ -8,6 +8,10 @@
       var value = el.getAttribute('data-' + lang);
       if (value !== null) el.innerHTML = value;
     });
+    document.querySelectorAll('[data-placeholder-en]').forEach(function (el) {
+      var value = el.getAttribute('data-placeholder-' + lang);
+      if (value !== null) el.setAttribute('placeholder', value);
+    });
     [['data-aria-', 'aria-label'], ['data-alt-', 'alt'], ['data-title-', 'title']].forEach(function (pair) {
       document.querySelectorAll('[' + pair[0] + 'en]').forEach(function (el) {
         var value = el.getAttribute(pair[0] + lang);
