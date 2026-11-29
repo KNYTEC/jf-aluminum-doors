@@ -1,0 +1,6 @@
+_unused-originals
+.thumbnail
+README.md
+.env*
+node_modules
+api/*.test.js
