@@ -45,4 +45,4 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-Sitemap: https://jfaluminumdoors.com/sitemap.xml
+Sitemap: https://www.jfaluminumdoors.com/sitemap.xml

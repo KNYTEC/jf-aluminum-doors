@@ -1,23 +1,29 @@
-# JF Aluminum Doors — Landing Page
+# JF Aluminum Doors
 
-Static site, single page. No build step. Deploys to Vercel as-is.
+Static bilingual site plus one Vercel function that emails quote requests to the shop. No build step. `index.html` is served at `/`.
 
-## Structure
-- `index.html` — the landing page (Bold Industrial direction)
-- `assets/` — logo, project photos, `lang.js` (EN/ES toggle)
-- `sitemap.xml` / `robots.txt` — for Google indexing
+## Quote form
 
-## Deploy (Vercel)
-1. Push this folder to a GitHub repo.
-2. Import the repo in Vercel as a **static site** (Framework Preset: "Other", no build command, output dir = root).
-3. `index.html` is served at `/`.
+The form asks for a name, a phone or email, the jobsite address, a rough width × height for each opening, optional notes, and optional photos or plans. `api/quote.js` sends that to the shop inbox with the files attached. A hidden honeypot and a short minimum fill time block simple spam.
 
-## Notes
-- Bilingual (EN/ES toggle, top-right). Language choice persists via localStorage.
-- Business details: JF Aluminum Doors · 5832 Holmes Ave, Los Angeles, CA 90001 · (323) 277-9270 · CA Lic. #1130494 · family-owned since 2011 · serving LA, Orange County & the Inland Empire.
-- Hours: Mon–Fri 9:00 AM – 3:30 PM (Sat–Sun closed).
+Submissions need SMTP credentials in the environment. Nothing secret is stored in the repo. See `.env.example`.
 
-## SEO
-- Title, meta description, Open Graph, Twitter card, and LocalBusiness JSON-LD are in `<head>` of `index.html`.
-- `sitemap.xml` and `robots.txt` reference **`https://jfaluminumdoors.com/`**. If you deploy on a different domain (e.g. a `.vercel.app` URL or another custom domain), **find-and-replace that URL** in `sitemap.xml`, `robots.txt`, and the `<head>` tags of `index.html` (canonical, og:url, og:image, twitter:image, JSON-LD `url`/`image`).
-- After deploy: submit `https://jfaluminumdoors.com/sitemap.xml` in Google Search Console.
+| Variable | Purpose |
+| --- | --- |
+| `SMTP_HOST` | Mail server. Already set on Production. |
+| `SMTP_PORT` | Optional. Defaults to `465`. |
+| `SMTP_USER` | Mailbox login. Already set on Production. |
+| `SMTP_PASS` | Mailbox password or Zoho app password. **Not set yet.** |
+| `MAIL_FROM` | Optional. Defaults to `SMTP_USER`. |
+| `MAIL_TO` | Optional. Defaults to `info@jfaluminumdoors.com`. Already set on Production. |
+
+`SMTP_HOST`, `SMTP_USER`, and `MAIL_TO` are currently Production-only. Add `SMTP_PASS`, and make the host, user, and recipient available to Preview too, before a preview can deliver mail.
+
+Vercel Web Analytics is included with `/_vercel/insights/script.js`. Enable it for this project in the Vercel dashboard (Analytics → Enable). Successful form submits send a `quote_submit` event. The phone number is not a call button and is not tracked.
+
+## Check
+
+```bash
+npm install
+npm test
+```
